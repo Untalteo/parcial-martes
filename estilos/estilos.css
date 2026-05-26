@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    transition: 0.3s;
+}
+
+header{
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p{
+    margin-bottom: 20px;
+    color: gray;
+}
+
+.controls{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input{
+    padding: 12px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button{
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+.catalogo{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card h2{
+    padding: 15px 15px 10px;
+}
+
+.card p{
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+.hidden{
+    display: none;
+}
+
+#mensaje{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+/* TABLETS */
+
+@media(min-width:600px){
+
+    .catalogo{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+/* DESKTOP */
+
+@media(min-width:1024px){
+
+    .catalogo{
+        grid-template-columns: repeat(3,1fr);
+    }
+
+}
+
+/* MODO OSCURO */
+
+.dark-mode{
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card{
+    background-color: #1f1f1f;
+}
+
+.dark-mode .card p{
+    color: #ccc;
+}
+
+.dark-mode input{
+    background-color: #333;
+    color: white;
+    border: 1px solid #666;
+}
+
+.dark-mode button{
+    background-color: white;
+    color: black;
+}
+
+.dark-mode header p{
+    color: #bbb;
+}
